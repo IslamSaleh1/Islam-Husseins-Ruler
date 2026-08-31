@@ -2,7 +2,7 @@
 
 Quiet precision for Pool Live Tour, 9 Ball, and Snooker on Windows.
 
-> دي الصفحة الرسمية للتحديثات والدعم. مفيش ملف تثبيت متاح للتحميل لحد دلوقتي؛ التحميل الرسمي هيظهر هنا لما إسلام حسين ينشر Release موقّع. الكود الخاص بالبرنامج مش منشور.
+> Official updates and support. No public installer is available yet. The proprietary application source remains private.
 
 ![Islam Hussein's Ruler icon](islam-husseins-ruler-icon.png)
 
@@ -12,24 +12,34 @@ Quiet precision for Pool Live Tour, 9 Ball, and Snooker on Windows.
 - Fast calibrated pocket selection and optional Auto Detect.
 - Resolution-aware saves that keep game window, ruler geometry, and lens settings together.
 - F10 Game Window Deck for Main Steam and Sandbox Steam.
-- Three complete visual themes, US English, and understandable Egyptian Arabic.
-- Built-in command portal, subscriber manual, tray controls, and secure account activation.
+- Three visual directions with light, dark, and system appearance, in English.
+- Interactive subscriber manual, tray controls, and secure account activation.
+
+## Official website
+
+[Islam Hussein's Ruler — account and activation portal](https://islam-husseins-ruler-activate.islambenahmed98.chatgpt.site)
+
+[Plans and prices](https://islam-husseins-ruler-activate.islambenahmed98.chatgpt.site/pricing) · [User Manual](https://islam-husseins-ruler-activate.islambenahmed98.chatgpt.site/manual) · [Contact](https://islam-husseins-ruler-activate.islambenahmed98.chatgpt.site/contact)
+
+The User Manual is available to signed-in subscribers. Owner controls remain private and require an authorized owner account.
 
 ## Download
 
 No public installer is available yet. When a release is published, use only the latest item under **Releases** and verify the checksum listed with it.
 
-## تحديثات البرنامج
+## Updates
 
-المسطرة بتراجع ملف `version.json` الموجود في الصفحة دي. لو النسخة المنشورة أحدث، اختيار **Check for Updates** هيفتح صفحة الـ Release الرسمية. لو مفيش نسخة أحدث، هتقول لك إنك على آخر إصدار.
+Use **Check for updates** inside the ruler. Published updates point back to this official repository. A public installer will appear under Releases when it is ready; this page does not distribute an unsigned test build.
 
 ## Support and socials
 
+- Facebook: [Islam Hussein](https://www.facebook.com/islaam.hussein)
 - Instagram: [@islaam.hussein](https://www.instagram.com/islaam.hussein/)
+- WhatsApp: [Message Islam directly](https://wa.me/201118789932)
 - Discord: [Islam Hussein's Ruler community](https://discord.gg/v3TayCZre)
 - GitHub: [@IslamSaleh1](https://github.com/IslamSaleh1)
 - InstaPay: [islamhussein1@instapay](https://ipn.eg/S/islamhussein1/instapay/7srxlP)
-- PayPal: [islambenahmed98@gmail.com](mailto:islambenahmed98@gmail.com)
+- PayPal: [paypal.me/islamsaleh1](https://paypal.me/islamsaleh1)
 
 ## Security
 
